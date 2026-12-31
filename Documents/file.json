@@ -1,0 +1,9 @@
+{
+  "description": "Generate a file with given specifications.",
+  "category": "file-generation",
+  "tags": [ "`html`", "`css`","`js`" ],
+  "language": "html",
+  "template": "`{_subfolder}` {topic}\n\r {_inputs}",
+  "parameters": [ "topic", "_subfolder", "_inputs" ],
+  "version": "1.0.0"
+}
